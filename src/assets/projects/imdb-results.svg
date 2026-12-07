@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#171717"/>
+
+  <g font-family="Arial, sans-serif">
+    <text x="400" y="45" fill="#f8fafc" font-size="25"
+          font-weight="bold" text-anchor="middle">
+      IMDb Sentiment Classification
+    </text>
+
+    <text x="400" y="73" fill="#a3a3a3" font-size="15"
+          text-anchor="middle">
+      TF-IDF + Logistic Regression | 25,000 test reviews
+    </text>
+
+    <text x="440" y="110" fill="#a3a3a3" font-size="16"
+          text-anchor="middle">Predicted sentiment</text>
+
+    <g fill="#d4d4d4" font-size="16" text-anchor="middle">
+      <text x="340" y="140">Negative</text>
+      <text x="540" y="140">Positive</text>
+      <text x="165" y="207">Negative</text>
+      <text x="165" y="307">Positive</text>
+
+      <text transform="translate(80 250) rotate(-90)">
+        Actual sentiment
+      </text>
+    </g>
+
+    <rect x="240" y="150" width="195" height="95"
+          rx="6" fill="#b91c1c"/>
+    <rect x="440" y="150" width="195" height="95"
+          rx="6" fill="#383838"/>
+    <rect x="240" y="250" width="195" height="95"
+          rx="6" fill="#383838"/>
+    <rect x="440" y="250" width="195" height="95"
+          rx="6" fill="#b91c1c"/>
+
+    <g fill="#ffffff" font-size="30" font-weight="bold"
+       text-anchor="middle">
+      <text x="337.5" y="208">11,131</text>
+      <text x="537.5" y="208">1,369</text>
+      <text x="337.5" y="308">1,264</text>
+      <text x="537.5" y="308">11,236</text>
+    </g>
+
+    <line x1="40" y1="380" x2="760" y2="380"
+          stroke="#404040"/>
+
+    <g fill="#ffc72c" font-size="30" font-weight="bold"
+       text-anchor="middle">
+      <text x="110" y="430">89.47%</text>
+      <text x="300" y="430">89.14%</text>
+      <text x="500" y="430">89.89%</text>
+      <text x="690" y="430">89.51%</text>
+    </g>
+
+    <g fill="#a3a3a3" font-size="16" text-anchor="middle">
+      <text x="110" y="460">Accuracy</text>
+      <text x="300" y="460">Precision</text>
+      <text x="500" y="460">Recall</text>
+      <text x="690" y="460">F1 Score</text>
+    </g>
+  </g>
+</svg>

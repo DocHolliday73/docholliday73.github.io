@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 80 80">
+
+  <rect width="80" height="80"
+        rx="8" fill="#101010"/>
+
+  <path d="M19 8 H75 L63 21 H7 Z"
+        fill="#b91c1c"/>
+
+  <text x="35" y="52"
+        font-family="Arial, sans-serif"
+        font-size="37"
+        font-weight="900"
+        font-style="italic"
+        text-anchor="middle"
+        letter-spacing="-4"
+        fill="#ffffff">SD</text>
+
+  <path d="M62 25 H77 L65 41 H76 L51 65 L59 46 H50 Z"
+        fill="#ffc72c"/>
+
+  <path d="M15 65 H49 L42 73 H7 Z"
+        fill="#b91c1c"/>
+
+</svg>
