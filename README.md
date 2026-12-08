@@ -1,4 +1,9 @@
 # Sheldon Dias — Software Engineering Portfolio
+![Performance](https://img.shields.io/badge/Performance-100-22c55e)
+![Accessibility](https://img.shields.io/badge/Accessibility-100-22c55e)
+![Best Practices](https://img.shields.io/badge/Best_Practices-100-22c55e)
+![SEO](https://img.shields.io/badge/SEO-100-22c55e)
+![Tests](https://img.shields.io/badge/Tests-39%20Passed-22c55e)
 
 ![Portfolio Preview](public/social-preview.png)
 
@@ -242,6 +247,38 @@ At the initial code-splitting milestone:
 These measurements represent production build
 output at that development milestone and may
 change as the website evolves.
+
+## Lighthouse Audit
+
+The production website was evaluated using Google
+PageSpeed Insights on December 7, 2026, with
+Lighthouse 13.7.0.
+
+| Category | Mobile | Desktop |
+|---|---:|---:|
+| Performance | 100 | 100 |
+| Accessibility | 100 | 100 |
+| Best Practices | 100 | 100 |
+| SEO | 100 | 100 |
+
+### Performance Metrics
+
+| Metric | Mobile | Desktop |
+|---|---:|---:|
+| First Contentful Paint | 0.9 s | 0.2 s |
+| Largest Contentful Paint | 0.9 s | 0.2 s |
+| Total Blocking Time | 0 ms | 50 ms |
+| Cumulative Layout Shift | 0 | 0 |
+| Speed Index | 1.1 s | 0.5 s |
+
+Both mobile and desktop audits achieved a score
+of 100 in all four Lighthouse categories.
+
+These results represent controlled homepage
+laboratory tests at the time of the audit.
+Real-world performance may vary.
+
+[View PageSpeed Insights Report](https://pagespeed.web.dev/analysis/https-docholliday73-github-io/2mfko04knzkjx8oeflqd3f?form_factor=mobile)
 
 ## Design Philosophy
 
