@@ -23,6 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 .test-build/
-/public/Sheldon_Dias_Resume.pdf
+
+# Private resumes must not be published
+/public/*_Private.pdf
 
 .DS_Store

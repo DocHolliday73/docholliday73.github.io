@@ -38,8 +38,8 @@ jobs:
       - name: Run verification pipeline
         run: npm run check
 
-      - name: Verify release privacy
-        run: test ! -f dist/Sheldon_Dias_Resume.pdf
+      - name: Verify public resume
+        run: test -s dist/Sheldon_Dias_Resume.pdf
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
