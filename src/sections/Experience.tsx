@@ -1,7 +1,16 @@
-import { Briefcase, Calendar, MapPin } from 'lucide-react'
+import {
+  Briefcase,
+  Calendar,
+  MapPin,
+  Cpu,
+} from 'lucide-react'
 
 import SectionHeading from '../components/SectionHeading'
-import { experiences } from '../data/experience'
+
+import {
+  experiences,
+  independentITExperience,
+} from '../data/experience'
 
 function Experience() {
   return (
@@ -15,7 +24,7 @@ function Experience() {
         <SectionHeading
           number="03"
           title="Professional Experience"
-          subtitle="Practical experience across industrial automation, automotive manufacturing, robotics and customer-focused operations."
+          subtitle="Practical experience across industrial automation, automotive manufacturing, robotics, independent IT support and customer-focused operations."
         />
 
         <div className="relative ml-3 space-y-10 border-l border-carbon-700 pl-8 sm:ml-5 sm:pl-12">
@@ -102,6 +111,59 @@ function Experience() {
           ))}
 
         </div>
+
+                {/* Independent technical experience */}
+        <article className="mt-12 border border-carbon-800 border-l-4 border-l-signal-400 bg-carbon-900/50 p-6 transition-colors hover:border-signal-400/50 sm:p-8">
+
+          <div className="mb-4 flex items-center gap-3 text-signal-400">
+
+            <Cpu size={23} />
+
+            <span className="font-mono text-xs font-medium uppercase tracking-wider">
+              Independent Technical Experience
+            </span>
+
+          </div>
+
+          <h3 className="mb-2 text-xl font-bold text-white sm:text-2xl">
+            {independentITExperience.title}
+          </h3>
+
+          <p className="mb-6 text-sm text-carbon-400">
+            Hands-on personal technical experience
+          </p>
+
+          <ul className="mb-6 space-y-3">
+
+            {independentITExperience.description.map((item) => (
+              <li
+                key={item}
+                className="flex items-start gap-3 text-sm leading-relaxed text-carbon-400"
+              >
+
+                <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-race-400" />
+
+                <span>{item}</span>
+
+              </li>
+            ))}
+
+          </ul>
+
+          <div className="flex flex-wrap gap-2">
+
+            {independentITExperience.skills.map((skill) => (
+              <span
+                key={skill}
+                className="rounded-full bg-carbon-800 px-3 py-1 text-xs text-carbon-300"
+              >
+                {skill}
+              </span>
+            ))}
+
+          </div>
+
+        </article>
 
       </div>
 

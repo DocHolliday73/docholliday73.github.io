@@ -94,3 +94,30 @@ export const experiences: Experience[] = [
     ],
   },
 ]
+export const independentITExperience = {
+  title: 'Computer Hardware & IT Support',
+
+  description: [
+    'Assembled and disassembled desktop and laptop computers, including hardware installation and component replacement.',
+    'Performed RAM, SSD and HDD upgrades, hardware diagnostics and systematic fault isolation.',
+    'Installed and configured Windows and Linux operating systems and diagnosed software and operating system issues.',
+    'Configured routers, network printers and peripheral equipment, and troubleshot Wi-Fi and Ethernet connectivity.',
+    'Installed and configured Microsoft Office applications and set up Android and iOS devices.',
+  ],
+
+  skills: [
+    'PC Assembly',
+    'Hardware Installation',
+    'Component Replacement',
+    'RAM & Storage Upgrades',
+    'Windows',
+    'Linux',
+    'Hardware Diagnostics',
+    'Network Troubleshooting',
+    'Printer Configuration',
+    'Microsoft Office',
+    'Android',
+    'iOS',
+    'Technical Support',
+  ],
+}
